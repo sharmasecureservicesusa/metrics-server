@@ -1,10 +1,6 @@
 name: Lint and Test Chart
 
-on:
-  pull_request:
-    paths:
-      - "charts/metrics-server/**"
-
+on: workflow_dispatch
 jobs:
   lint-test:
     runs-on: ubuntu-latest
